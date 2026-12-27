@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Irakurri - 思い出して、読んで、1 行残す</title>
-<meta name="description" content="毎日の読書を「思い出す・読む・1 行残す」の 3 つの動きにした、読む習慣のための iPhone アプリ。記録は iPhone の中だけに残り、アカウント登録も広告もありません。">
+<meta name="description" content="毎日の読書を「思い出す・読む・1 行残す」の 3 つの動きにした、読む習慣のための iPhone アプリ。1 行は話して残せて、本はバーコードや Amazon の URL から登録できます。記録は iPhone の中だけに残り、アカウント登録も広告もありません。">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -25,13 +25,27 @@
 <li><figure><picture><source srcset="assets/shot-records-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/shot-records-light.png" width="540" height="1173" loading="lazy" alt="記録の画面。連続日数、読んだ日の数、読了の冊数"></picture><figcaption>記録</figcaption></figure></li>
 <li><figure><picture><source srcset="assets/shot-shelf-dark.png" media="(prefers-color-scheme: dark)"><img src="assets/shot-shelf-light.png" width="540" height="1173" loading="lazy" alt="本棚の画面。読んでいる本と読了した本の一覧"></picture><figcaption>本棚</figcaption></figure></li>
 </ul>
+<h2>入れる手間を、できるだけ小さく</h2>
+<ol class="features">
+<li><strong>話して残す</strong><br>残す 1 行は、ボタンを押している間に話すだけで文字になります。どこまで読んだか(ページ数)も、声で入れられます。音声は iPhone の中で文字にするので、外へ送りません。</li>
+<li><strong>カメラでバーコードを読む</strong><br>本の追加は、裏表紙のバーコードにカメラを向けるだけ。書名・著者・ページ数が入ります。「ISBN 978…」と印刷された文字も読めます。</li>
+<li><strong>Amazon の URL を貼る</strong><br>紙の本の商品ページの URL を貼ると、そこから ISBN(本の番号)を取り出して、同じように本の情報を入れます。URL そのものは、どこにも送りません。ISBN を直接打っても調べられます。</li>
+</ol>
 <h2>特徴</h2>
 <ol class="features">
-<li><strong>思い出す → 読む → 残す</strong><br>前に残した 1 行を思い出してから読み、読んだところから 1 行だけ残します。1 行は、キーボードでも、ボタンを押している間に話しても入れられます。</li>
+<li><strong>思い出す → 読む → 残す</strong><br>前に残した 1 行を思い出してから読み、読んだところから 1 行だけ残します。数分で終わる、毎日同じ 3 つの動きです。</li>
 <li><strong>覚えたい本と、楽しむ本</strong><br>覚えたい本は、残した 1 行を、忘れかけた頃にもう一度たずねます。楽しむ本は、読んだ日を記録するだけです。厚い本は、同じ本を 4 回、浅い回から深い回へ重ねて読む「重ね読み」にもできます。</li>
 <li><strong>続けるための記録</strong><br>連続日数、読んだ日のカレンダー、手に入れた本・読み始めた本・読み終えた本の冊数。自分で決めた時刻に、1 日 1 回の通知も送れます。</li>
-<li><strong>本棚</strong><br>読んでいる・読みかけ・未着手・読了に、記録から自動で分かれます。本の追加は、ISBN を打つか、カメラでバーコードを読むと、書名・著者・ページ数が入ります。</li>
+<li><strong>本棚</strong><br>読んでいる・読みかけ・未着手・読了に、記録から自動で分かれます。書名・著者・読みがなで絞り込めて、五十音順にも並べられます。</li>
 </ol>
+<h2>Ohar と連動</h2>
+<p>読書メモのアプリ <a href="https://froggugugugu.github.io/ohar-site/">Ohar</a> を使っているなら、読書メモのフォルダをつなぐと、2 つのアプリが 1 冊の本でつながります。Ohar が無くても、Irakurri はそのまま使えます。</p>
+<ol class="features">
+<li><strong>今日のメモから 1 行を選ぶ</strong><br>残す画面に、その本の今日の Ohar のメモが出ます。押すと、残す 1 行に取り込めます。</li>
+<li><strong>本を足すと、ノートもできる</strong><br>Irakurri で本を追加すると、Ohar のフォルダにその本のノートを作ります。Ohar にある本から選んで追加することもできます。</li>
+<li><strong>読みながら Ohar を開く</strong><br>読む画面から、Ohar の読書メモをすぐ開けます。本の詳細では、Ohar に書いたメモを読み返せます。</li>
+</ol>
+<p>Irakurri が Ohar のフォルダに書くのは、新しい本のノートを 1 つ作るときだけです。すでにあるメモは、書き換えも削除もしません。</p>
 <h2>プライバシー</h2>
 <p>Irakurri は、あなたの本・記録・残した 1 行・利用状況を開発者へ送りません。利用状況の分析や広告の仕組みも使っていません。通信するのは、本の追加で本の情報を調べるときだけで、ISBN(本の番号)だけを国立国会図書館サーチへ送ります。くわしくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
 <h2>動作環境</h2>
